@@ -1,4 +1,4 @@
-LINUX SYSTEM ADMINISTRATION TOOLKIT
+## LINUX SYSTEM ADMINISTRATION TOOLKIT
 
 Project Description:
 
@@ -39,10 +39,10 @@ HOW TO RUN:
 4. Run main.sh.
 
 COMMAND:
-
+```
 chmod +x main.sh modules/*.sh
-
 ./main.sh
+```
 
 OUTPUT FOLDERS:
 
