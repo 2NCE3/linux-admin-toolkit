@@ -1,0 +1,32 @@
+PROJECT REPORT OUTLINE
+
+1. Cover Page
+
+2. Abstract
+
+3. Introduction and Objective
+
+4. Problem Statement
+
+5. Project Scope
+
+6. System Design
+   - Workflow Diagram
+   - Data Flow Diagram
+
+7. Implementation
+   - Setup Procedure
+   - Shell Script Code
+   - Screenshots
+
+8. Handling Conflicting Requirements (EP2)
+
+9. Discussion of Real-world Context (EP4)
+
+10. Challenges Faced and Solutions (EP1)
+
+11. Stakeholder/Client Interaction Summary (EA2)
+
+12. Societal and Environmental Impact (EA4)
+
+13. References

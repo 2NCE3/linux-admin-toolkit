@@ -1,0 +1,47 @@
+PROJECT TEST CASES
+
+1. System Information
+Check OS, Hostname and Kernel.
+
+2. CPU and RAM
+Check CPU and RAM information.
+
+3. Disk Usage
+Check disk space and folder size.
+
+4. User Management
+Check existing users.
+
+5. Process Management
+Check running processes.
+
+6. File Management
+Create and search files.
+
+7. Backup and Restore
+Create backup and restore sample folder.
+
+8. Log Monitoring
+Check recent system logs.
+
+9. Network Information
+Check IP, DNS and Ports.
+
+10. Health Report
+Generate system health report.
+
+11. Permission Management
+Change test file permission.
+
+12. Access Control
+Check user ID and groups.
+
+13. Security Check
+Check firewall status.
+
+14. Network Troubleshooting
+Test IP, Gateway, Ping and DNS.
+
+Record the actual output and take screenshots
+after testing each module.
+
