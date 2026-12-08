@@ -1,47 +1,79 @@
-PROJECT TEST CASES
+========================================
+             PROJECT TEST CASES
+========================================
 
-1. System Information
-Check OS, Hostname and Kernel.
+TEST 01: Main Menu
+Action: Run main.sh
+Expected Result: Main menu should appear.
 
-2. CPU and RAM
-Check CPU and RAM information.
+TEST 02: System Information
+Action: Open System Information.
+Expected Result: System details should display.
 
-3. Disk Usage
-Check disk space and folder size.
+TEST 03: CPU & RAM Monitoring
+Action: Open CPU & RAM Monitoring.
+Expected Result: CPU and RAM information should display.
 
-4. User Management
-Check existing users.
+TEST 04: Disk Usage Monitoring
+Action: Open Disk Usage Monitoring.
+Expected Result: Disk space information should display.
 
-5. Process Management
-Check running processes.
+TEST 05: User Management
+Action: Open User Management.
+Expected Result: User management options should appear.
 
-6. File Management
-Create and search files.
+TEST 06: Process Management
+Action: Open Process Management.
+Expected Result: Running process information should display.
 
-7. Backup and Restore
-Create backup and restore sample folder.
+TEST 07: File Management
+Action: Open File Management.
+Expected Result: File operations should work.
 
-8. Log Monitoring
-Check recent system logs.
+TEST 08: Backup & Restore
+Action: Create and restore a backup.
+Expected Result: Backup and restore should work.
 
-9. Network Information
-Check IP, DNS and Ports.
+TEST 09: Log Monitoring
+Action: Open Log Monitoring.
+Expected Result: Log information should display.
 
-10. Health Report
-Generate system health report.
+TEST 10: Network Information
+Action: Open Network Information.
+Expected Result: Network details should display.
 
-11. Permission Management
-Change test file permission.
+TEST 11: System Health Report
+Action: Generate a health report.
+Expected Result: System health report should be saved.
 
-12. Access Control
-Check user ID and groups.
+TEST 12: Permission Management
+Action: Open Permission Management.
+Expected Result: Permission options should appear.
 
-13. Security Check
-Check firewall status.
+TEST 13: User Access Control
+Action: Open User Access Control.
+Expected Result: Access control options should appear.
 
-14. Network Troubleshooting
-Test IP, Gateway, Ping and DNS.
+TEST 14: Security Check
+Action: Run Security Check.
+Expected Result: Basic security information should display.
 
-Record the actual output and take screenshots
-after testing each module.
+TEST 15: Network Troubleshooting
+Action: Run Network Troubleshooting.
+Expected Result: Network checking options should work.
 
+TEST 16: Report Generation
+Action: Generate a module report.
+Expected Result: Report should be saved in reports/.
+
+TEST 17: Activity Log
+Action: Select Activity Log.
+Expected Result: Toolkit activity should be displayed.
+
+TEST 18: Main Menu Navigation & Exit
+Action: Return to Main Menu and select Exit.
+Expected Result: Menu navigation and exit should work.
+
+========================================
+            END OF TEST CASES
+========================================

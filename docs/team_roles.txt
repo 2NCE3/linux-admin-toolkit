@@ -1,26 +1,54 @@
-TEAM ROLE DISTRIBUTION
+========================================
+       TEAM ROLES & RESPONSIBILITIES
+========================================
 
-1. Md. Hasibur Rahman (ID: 241-15-806)
-   - Main Menu Integration (main.sh)
-   - Module 1: System Information (modules/system_info.sh)
-   - Module 2: CPU and RAM Monitoring (modules/cpu_ram.sh)
+PROJECT: Linux System Administration Toolkit
+         Using Shell Scripting
 
-2. Md. Wahidur Rahman (ID: 241-15-865)
-   - Module 3: Disk Usage Monitoring (modules/disk_usage.sh)
-   - Module 4: User Management (modules/user_management.sh)
-   - Module 5: Process Management (modules/process_management.sh)
+1. Md. Hasibur Rahman
+   Student ID: 241-15-806
 
-3. Md. Rahul Hossain (ID: 241-15-766)
-   - Module 6: File and Directory Management (modules/file_management.sh)
-   - Module 7: Backup and Restore (modules/backup_restore.sh)
-   - Module 8: Log Monitoring (modules/log_monitoring.sh)
+   Responsibilities:
+   - Developed the Main Menu (main.sh).
+   - Developed Modules 1: System Information.
+   - Developed Modules 2: CPU and RAM Monitoring.
+   - Created the project folder structure.
+   - Prepared the remaining project files.
+   - Managed project integration and documentation.
+   - Organized and completed the overall project.
 
-4. Md. Sabbir Hossaine (ID: 241-15-673)
-   - Module 9: Network Information (modules/network_info.sh)
-   - Module 10: System Health Report (modules/health_report.sh)
-   - Module 11: Permission Management (modules/permission_management.sh)
+2. Md. Wahidur Rahman
+   Student ID: 241-15-865
 
-5. Md. Arman Hossen Ripon (ID: 241-15-883)
-   - Module 12: User Access Control (modules/access_control.sh)
-   - Module 13: Basic Security Check (modules/security_check.sh)
-   - Module 14: Network Troubleshooting (modules/network_troubleshooting.sh)
+   Responsibilities:
+   - Developed Module 3: Disk Usage Monitoring.
+   - Developed Module 4: User Management.
+   - Developed Module 5: Process Management.
+
+3. Md. Rahul Hossain
+   Student ID: 241-15-766
+
+   Responsibilities:
+   - Developed Module 6: File Management.
+   - Developed Module 7: Backup & Restore.
+   - Developed Module 8: Log Monitoring.
+
+4. Md. Sabbir Hossaine
+   Student ID: 241-15-673
+
+   Responsibilities:
+   - Developed Module 9: Network Information.
+   - Developed Module 10: System Health Report.
+   - Developed Module 11: Permission Management.
+
+5. Md. Arman Hossen Ripon
+   Student ID: 241-15-883
+
+   Responsibilities:
+   - Developed Module 12: User Access Control.
+   - Developed Module 13: Security Check.
+   - Developed Module 14: Network Troubleshooting.
+
+========================================
+          END OF TEAM ROLES
+========================================

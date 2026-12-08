@@ -1,0 +1,19 @@
+========================================
+          PROJECT LIMITATIONS
+========================================
+
+1. The project is mainly designed for Ubuntu Linux.
+
+2. Some administrative tasks require sudo permission.
+
+3. Some features depend on system utilities installed in Ubuntu.
+
+4. Network checking results may depend on internet connectivity.
+
+5. The project provides basic system administration features, not a complete professional administration system.
+
+6. The toolkit uses a command-line interface instead of a graphical interface.
+
+========================================
+       END OF PROJECT LIMITATIONS
+========================================

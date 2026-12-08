@@ -1,0 +1,35 @@
+==========================================
+          CPU AND RAM MONITORING
+==========================================
+
+1. CPU Model:
+Model name:                              12th Gen Intel(R) Core(TM) i5-1235U
+
+2. CPU Core Count:
+4
+
+3. RAM Information:
+               total        used        free      shared  buff/cache   available
+Mem:           3.3Gi       1.3Gi       637Mi        43Mi       1.7Gi       2.0Gi
+Swap:          3.8Gi          0B       3.8Gi
+
+4. RAM Usage Percentage:
+38.86%
+
+5. Top 5 CPU Consuming Processes:
+    PID COMMAND         %CPU
+   2694 gnome-shell      8.5
+   3648 ptyxis           2.9
+   3030 ibus-extension-  0.4
+      1 systemd          0.2
+   1050 snapd            0.2
+
+6. Top 5 RAM Consuming Processes:
+    PID COMMAND         %MEM
+   3648 ptyxis          13.2
+   2694 gnome-shell     10.6
+   3719 mutter-x11-fram  3.4
+   3271 gjs              2.1
+   3773 ibus-x11         2.0
+
+==========================================

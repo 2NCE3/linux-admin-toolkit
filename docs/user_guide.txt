@@ -1,0 +1,36 @@
+========================================
+             USER GUIDE
+========================================
+
+PROJECT: Linux System Administration Toolkit
+
+1. Open Ubuntu Terminal.
+
+2. Go to the project directory:
+
+   cd ~/Linux-Admin-Toolkit
+
+3. Run the main script:
+
+   bash main.sh
+
+4. The Main Menu will appear.
+
+5. Select a module by entering its option number.
+
+6. Follow the instructions displayed on the screen.
+
+7. After completing a task, return to the Main Menu.
+
+8. Select another module or choose Exit to close the toolkit.
+
+IMPORTANT NOTES:
+
+- Some administrative tasks require sudo permission.
+- Generated reports are stored in the reports folder.
+- Backup files are stored in the backups folder.
+- Activity records are stored in the logs folder.
+
+========================================
+           END OF USER GUIDE
+========================================
