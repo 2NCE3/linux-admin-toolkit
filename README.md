@@ -60,6 +60,16 @@ bash main.sh
 
 Main menu options `15` and `16` display `logs/toolkit.log` and project info; `0` exits.
 
+## Team Members & Responsibilities
+
+| Member | Student ID | Assigned Parts | GitHub Profile |
+|--------|------------|----------------|:--------------:|
+| Md. Hasibur Rahman | `241-15-806` | `main.sh`, Module 1, 2 | [@Hasib55-bit](https://github.com/Hasib55-bit) |
+| Md. Wahidur Rahman | `241-15-865` | Module 3, 4, 5 | [@Saief24](https://github.com/Saief24) |
+| Md. Rahul Hossain | `241-15-766` | Module 6, 7, 8 | [@Rahul003-phy](https://github.com/Rahul003-phy) |
+| Md. Sabbir Hossaine | `241-15-673` | Module 9, 10, 11 | [@sabbir-hossine](https://github.com/sabbir-hossine) |
+| Md. Arman Hossen Ripon | `241-15-883` | Module 12, 13, 14 | [@armanhossen-dev](https://github.com/armanhossen-dev) |
+
 ## Documentation
 
 - [Project Workflow](docs/workflow.txt)
