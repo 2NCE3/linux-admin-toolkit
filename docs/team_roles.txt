@@ -1,23 +1,26 @@
 TEAM ROLE DISTRIBUTION
 
-Member 1:
-Project Coordinator and Main Menu Integration.
+1. Md. Hasibur Rahman (ID: 241-15-806)
+   - Main Menu Integration (main.sh)
+   - Module 1: System Information (modules/system_info.sh)
+   - Module 2: CPU and RAM Monitoring (modules/cpu_ram.sh)
 
-Member 2:
-System Information, CPU, RAM and Disk Monitoring.
+2. Md. Wahidur Rahman (ID: 241-15-865)
+   - Module 3: Disk Usage Monitoring (modules/disk_usage.sh)
+   - Module 4: User Management (modules/user_management.sh)
+   - Module 5: Process Management (modules/process_management.sh)
 
-Member 3:
-User Management and Process Management.
+3. Md. Rahul Hossain (ID: 241-15-766)
+   - Module 6: File and Directory Management (modules/file_management.sh)
+   - Module 7: Backup and Restore (modules/backup_restore.sh)
+   - Module 8: Log Monitoring (modules/log_monitoring.sh)
 
-Member 4:
-File Management, Backup and Permission Management.
+4. Md. Sabbir Hossaine (ID: 241-15-673)
+   - Module 9: Network Information (modules/network_info.sh)
+   - Module 10: System Health Report (modules/health_report.sh)
+   - Module 11: Permission Management (modules/permission_management.sh)
 
-Member 5:
-Network, Log Monitoring and Security.
-
-Member 6:
-Testing, Screenshots and Documentation.
-
-Note:
-Actual team members and their contributions
-should be recorded in the final report.
+5. Md. Arman Hossen Ripon (ID: 241-15-883)
+   - Module 12: User Access Control (modules/access_control.sh)
+   - Module 13: Basic Security Check (modules/security_check.sh)
+   - Module 14: Network Troubleshooting (modules/network_troubleshooting.sh)
