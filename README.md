@@ -60,6 +60,16 @@ bash main.sh
 
 Main menu options `15` and `16` display `logs/toolkit.log` and project info; `0` exits.
 
+## Team Members & Responsibilities
+
+| Member | Student ID | Assigned Parts |
+|--------|------------|----------------|
+| Md. Hasibur Rahman | `241-15-806` | `main.sh` (Main Menu), Module 1 (System Information), Module 2 (CPU & RAM Monitoring) |
+| Md. Wahidur Rahman | `241-15-865` | Module 3 (Disk Usage), Module 4 (User Management), Module 5 (Process Management) |
+| Md. Rahul Hossain | `241-15-766` | Module 6 (File & Directory Management), Module 7 (Backup & Restore), Module 8 (Log Monitoring) |
+| Md. Sabbir Hossaine | `241-15-673` | Module 9 (Network Information), Module 10 (System Health Report), Module 11 (Permission Management) |
+| Md. Arman Hossen Ripon | `241-15-883` | Module 12 (User Access Control), Module 13 (Basic Security Check), Module 14 (Network Troubleshooting) |
+
 ## Documentation
 
 - [Project Workflow](docs/workflow.txt)
