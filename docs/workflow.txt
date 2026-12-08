@@ -1,0 +1,30 @@
+PROJECT WORKFLOW
+
+START
+  |
+  |
+Run main.sh
+  |
+  |
+Display Main Menu
+  |
+  |
+User Selects a Module
+  |
+  |
+Run Selected Module
+  |
+  |
+Perform Selected Task
+  |
+  |
+Display Result
+  |
+  |
+Save Report / Backup / Log
+  |
+  |
+Return to Main Menu
+  |
+  |
+EXIT

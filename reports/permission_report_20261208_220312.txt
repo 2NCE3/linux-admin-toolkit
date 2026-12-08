@@ -1,0 +1,21 @@
+PERMISSION MANAGEMENT REPORT
+Date: Tue Dec  8 10:03:12 PM +06 2026
+
+Current User:
+hasib
+
+Project Folder Permissions:
+drwxrwxr-x 10 hasib hasib 4096 Dec  8 21:30 .
+
+Files and Folders:
+total 40
+-rw-rw-r-- 1 hasib hasib   17 Nov 29 14:56 README.md
+drwxrwxr-x 3 hasib hasib 4096 Dec  8 21:30 back
+drwxrwxr-x 3 hasib hasib 4096 Dec  8 21:31 backups
+drwxrwxr-x 3 hasib hasib 4096 Dec  8 21:20 demo_sample
+drwxrwxr-x 2 hasib hasib 4096 Nov 29 17:37 docs
+drwxrwxr-x 2 hasib hasib 4096 Nov 29 15:34 logs
+-rwxrwxr-x 1 hasib hasib 2410 Nov 29 16:37 main.sh
+drwxrwxr-x 2 hasib hasib 4096 Dec  8 21:57 modules
+drwxrwxr-x 2 hasib hasib 4096 Dec  8 22:03 reports
+drwxrwxr-x 2 hasib hasib 4096 Nov 29 13:44 screenshots

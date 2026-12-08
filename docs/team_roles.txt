@@ -1,0 +1,23 @@
+TEAM ROLE DISTRIBUTION
+
+Member 1:
+Project Coordinator and Main Menu Integration.
+
+Member 2:
+System Information, CPU, RAM and Disk Monitoring.
+
+Member 3:
+User Management and Process Management.
+
+Member 4:
+File Management, Backup and Permission Management.
+
+Member 5:
+Network, Log Monitoring and Security.
+
+Member 6:
+Testing, Screenshots and Documentation.
+
+Note:
+Actual team members and their contributions
+should be recorded in the final report.

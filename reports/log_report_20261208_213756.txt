@@ -1,0 +1,68 @@
+LOG MONITORING REPORT
+Date: Tue Dec  8 09:37:56 PM +06 2026
+
+Recent System Logs:
+Dec 08 21:30:56 hasib-VirtualBox org.gnome.Nautilus[8851]: Connecting to org.freedesktop.Tracker3.Miner.Files
+Dec 08 21:30:56 hasib-VirtualBox dbus-daemon[2390]: [session uid=1000 pid=2390 pidfd=5] Successfully activated service 'org.gnome.Nautilus'
+Dec 08 21:30:57 hasib-VirtualBox org.gnome.Nautilus[8851]: libEGL warning: failed to get driver name for fd -1
+Dec 08 21:30:57 hasib-VirtualBox org.gnome.Nautilus[8851]: libEGL warning: MESA-LOADER: failed to retrieve device information
+Dec 08 21:30:57 hasib-VirtualBox org.gnome.Nautilus[8851]: libEGL warning: failed to get driver name for fd -1
+Dec 08 21:30:57 hasib-VirtualBox org.gnome.Nautilus[8851]: MESA: error: ZINK: failed to choose pdev
+Dec 08 21:30:57 hasib-VirtualBox org.gnome.Nautilus[8851]: libEGL warning: egl: failed to create dri2 screen
+Dec 08 21:30:57 hasib-VirtualBox dbus-daemon[1028]: [system] Activating via systemd: service name='org.freedesktop.hostname1' unit='dbus-org.freedesktop.hostname1.service' requested by ':1.167' (uid=1000 pid=8851 comm="/usr/bin/nautilus --gapplication-service" label="unconfined")
+Dec 08 21:30:57 hasib-VirtualBox systemd[1]: Starting systemd-hostnamed.service - Hostname Service...
+Dec 08 21:30:57 hasib-VirtualBox systemd[1]: Started systemd-hostnamed.service - Hostname Service.
+Dec 08 21:30:57 hasib-VirtualBox dbus-daemon[1028]: [system] Successfully activated service 'org.freedesktop.hostname1'
+Dec 08 21:31:27 hasib-VirtualBox systemd[1]: systemd-hostnamed.service: Deactivated successfully.
+Dec 08 21:34:40 hasib-VirtualBox systemd[1]: Started anacron.service - Run anacron jobs.
+Dec 08 21:34:40 hasib-VirtualBox anacron[9038]: Anacron 2.3 started on 2026-12-08
+Dec 08 21:34:40 hasib-VirtualBox anacron[9038]: Normal exit (0 jobs run)
+Dec 08 21:34:40 hasib-VirtualBox systemd[1]: anacron.service: Deactivated successfully.
+Dec 08 21:35:34 hasib-VirtualBox chronyd[1138]: Could not connect to [2620:2d:4002:1::1123]:4460 (ntp-bootstrap.ubuntu.com) : Connection refused
+Dec 08 21:37:38 hasib-VirtualBox sudo[9060]: pam_unix(sudo:session): session opened for user root(uid=0) by hasib(uid=1000)
+Dec 08 21:37:38 hasib-VirtualBox sudo[9060]: hasib : TTY=/dev/pts/1 ; PWD=/home/hasib/Linux-Admin-Toolkit ; USER=root ; COMMAND=/usr/bin/tail -20 /var/log/auth.log
+Dec 08 21:37:38 hasib-VirtualBox sudo[9060]: pam_unix(sudo:session): session closed for user root
+
+Error Messages:
+Dec 08 19:18:36 hasib-VirtualBox chronyd[1138]: Could not connect to [2620:2d:4000:1::2123]:4460 (1.ntp.ubuntu.com) : Connection refused
+Dec 08 19:18:36 hasib-VirtualBox chronyd[1138]: Could not connect to [2620:2d:4000:1::3123]:4460 (2.ntp.ubuntu.com) : Connection refused
+Dec 08 19:18:36 hasib-VirtualBox chronyd[1138]: Could not connect to [2620:2d:4002:1::2123]:4460 (3.ntp.ubuntu.com) : Connection refused
+Dec 08 19:18:36 hasib-VirtualBox chronyd[1138]: Could not connect to [2620:2d:4002:1::3123]:4460 (4.ntp.ubuntu.com) : Connection refused
+Dec 08 19:18:46 hasib-VirtualBox chronyd[1138]: Could not connect to [2620:2d:4002:1::1123]:4460 (ntp-bootstrap.ubuntu.com) : Connection refused
+Dec 08 19:18:50 hasib-VirtualBox systemd[2368]: Failed to start update-notifier-crash.service - Notification regarding a crash report.
+Dec 08 19:19:05 hasib-VirtualBox chronyd[1138]: Could not connect to [2620:2d:4002:1::1123]:4460 (ntp-bootstrap.ubuntu.com) : Connection refused
+Dec 08 19:19:40 hasib-VirtualBox chronyd[1138]: Could not connect to [2620:2d:4002:1::1123]:4460 (ntp-bootstrap.ubuntu.com) : Connection refused
+Dec 08 19:20:48 hasib-VirtualBox chronyd[1138]: Could not connect to [2620:2d:4002:1::1123]:4460 (ntp-bootstrap.ubuntu.com) : Connection refused
+Dec 08 19:22:59 hasib-VirtualBox chronyd[1138]: Could not connect to [2620:2d:4002:1::1123]:4460 (ntp-bootstrap.ubuntu.com) : Connection refused
+Dec 08 19:27:19 hasib-VirtualBox chronyd[1138]: Could not connect to [2620:2d:4002:1::1123]:4460 (ntp-bootstrap.ubuntu.com) : Connection refused
+Dec 08 19:35:54 hasib-VirtualBox chronyd[1138]: Could not connect to [2620:2d:4002:1::1123]:4460 (ntp-bootstrap.ubuntu.com) : Connection refused
+Dec 08 19:53:01 hasib-VirtualBox chronyd[1138]: Could not connect to [2620:2d:4002:1::1123]:4460 (ntp-bootstrap.ubuntu.com) : Connection refused
+Dec 08 20:26:59 hasib-VirtualBox chronyd[1138]: Could not connect to [2620:2d:4000:1::2123]:4460 (1.ntp.ubuntu.com) : Connection refused
+Dec 08 20:26:59 hasib-VirtualBox chronyd[1138]: Could not connect to [2620:2d:4000:1::3123]:4460 (2.ntp.ubuntu.com) : Connection refused
+Dec 08 20:26:59 hasib-VirtualBox chronyd[1138]: Could not connect to [2620:2d:4002:1::2123]:4460 (3.ntp.ubuntu.com) : Connection refused
+Dec 08 20:26:59 hasib-VirtualBox chronyd[1138]: Could not connect to [2620:2d:4002:1::3123]:4460 (4.ntp.ubuntu.com) : Connection refused
+Dec 08 20:27:14 hasib-VirtualBox chronyd[1138]: Could not connect to [2620:2d:4002:1::1123]:4460 (ntp-bootstrap.ubuntu.com) : Connection refused
+Dec 08 20:27:15 hasib-VirtualBox chronyd[1138]: NTS-KE session with 91.189.91.112:4460 (3.ntp.ubuntu.com) timed out
+Dec 08 21:35:34 hasib-VirtualBox chronyd[1138]: Could not connect to [2620:2d:4002:1::1123]:4460 (ntp-bootstrap.ubuntu.com) : Connection refused
+
+Warning Messages:
+Dec 08 20:40:51 hasib-VirtualBox chronyd[1138]: Forward time jump detected!
+Dec 08 20:41:31 hasib-VirtualBox rtkit-daemon[1435]: The canary thread is apparently starving. Taking action.
+Dec 08 20:41:31 hasib-VirtualBox chronyd[1138]: Forward time jump detected!
+Dec 08 20:43:03 hasib-VirtualBox chronyd[1138]: Forward time jump detected!
+Dec 08 20:48:21 hasib-VirtualBox chronyd[1138]: Forward time jump detected!
+Dec 08 20:50:35 hasib-VirtualBox rtkit-daemon[1435]: The canary thread is apparently starving. Taking action.
+Dec 08 20:50:45 hasib-VirtualBox rtkit-daemon[1435]: The canary thread is apparently starving. Taking action.
+Dec 08 20:50:47 hasib-VirtualBox chronyd[1138]: Forward time jump detected!
+Dec 08 20:51:23 hasib-VirtualBox rtkit-daemon[1435]: The canary thread is apparently starving. Taking action.
+Dec 08 20:59:29 hasib-VirtualBox chronyd[1138]: Forward time jump detected!
+Dec 08 21:00:32 hasib-VirtualBox kernel: kauditd_printk_skb: 12 callbacks suppressed
+Dec 08 21:05:18 hasib-VirtualBox chronyd[1138]: Forward time jump detected!
+Dec 08 21:07:47 hasib-VirtualBox update-notifier[2892]: g_object_get_data: assertion 'G_IS_OBJECT (object)' failed
+Dec 08 21:08:59 hasib-VirtualBox kernel: workqueue: e1000_watchdog [e1000] hogged CPU for >10000us 5 times, consider switching to WQ_UNBOUND
+Dec 08 21:30:57 hasib-VirtualBox org.gnome.Nautilus[8851]: libEGL warning: failed to get driver name for fd -1
+Dec 08 21:30:57 hasib-VirtualBox org.gnome.Nautilus[8851]: libEGL warning: MESA-LOADER: failed to retrieve device information
+Dec 08 21:30:57 hasib-VirtualBox org.gnome.Nautilus[8851]: libEGL warning: failed to get driver name for fd -1
+Dec 08 21:30:57 hasib-VirtualBox org.gnome.Nautilus[8851]: MESA: error: ZINK: failed to choose pdev
+Dec 08 21:30:57 hasib-VirtualBox org.gnome.Nautilus[8851]: libEGL warning: egl: failed to create dri2 screen
+Dec 08 21:35:34 hasib-VirtualBox chronyd[1138]: Could not connect to [2620:2d:4002:1::1123]:4460 (ntp-bootstrap.ubuntu.com) : Connection refused

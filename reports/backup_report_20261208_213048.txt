@@ -1,0 +1,5 @@
+BACKUP MANAGEMENT REPORT
+Date: Tue Dec  8 09:30:48 PM +06 2026
+
+Available Backups:
+-rw-rw-r-- 1 hasib hasib 893 Dec  8 21:28 backups/backup_20261208_212818.tar.gz

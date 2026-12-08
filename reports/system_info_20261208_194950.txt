@@ -1,0 +1,40 @@
+==========================================
+          SYSTEM INFORMATION
+==========================================
+
+1. Operating System:
+PRETTY_NAME="Ubuntu 26.04.1 LTS"
+
+2. OS Version:
+VERSION_ID="26.04"
+
+3. Hostname:
+hasib-VirtualBox
+
+4. Current User:
+hasib
+
+5. User ID:
+uid=1000(hasib) gid=1000(hasib) groups=1000(hasib),4(adm),24(cdrom),27(sudo),30(dip),46(plugdev),100(users),111(lpadmin),114(lxd),973(vboxsf)
+
+6. Kernel Version:
+7.0.0-31-generic
+
+7. System Architecture:
+x86_64
+
+8. CPU Processing Units:
+4
+
+9. System Uptime:
+up 1 hour, 42 minutes
+
+10. Last Boot Time:
+2026-12-08 18:07:09
+
+11. Logged-in Users:
+
+12. Current Date and Time:
+Tue Dec  8 07:49:51 PM +06 2026
+
+==========================================

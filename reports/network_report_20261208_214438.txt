@@ -1,0 +1,64 @@
+NETWORK INFORMATION REPORT
+Date: Tue Dec  8 09:44:38 PM +06 2026
+
+IP Address:
+lo               UNKNOWN        127.0.0.1/8 ::1/128 
+enp0s3           UP             10.0.2.15/24 fd17:625c:f037:2:a00:27ff:fe0a:d1c4/64 fe80::a00:27ff:fe0a:d1c4/64 
+
+Network Interfaces:
+1: lo: <LOOPBACK,UP,LOWER_UP> mtu 65536 qdisc noqueue state UNKNOWN mode DEFAULT group default qlen 1000
+    link/loopback 00:00:00:00:00:00 brd 00:00:00:00:00:00
+2: enp0s3: <BROADCAST,MULTICAST,UP,LOWER_UP> mtu 1500 qdisc fq_codel state UP mode DEFAULT group default qlen 1000
+    link/ether 08:00:27:0a:d1:c4 brd ff:ff:ff:ff:ff:ff
+    altname enx0800270ad1c4
+
+Default Gateway:
+default via 10.0.2.2 dev enp0s3 proto dhcp src 10.0.2.15 metric 100 
+
+DNS Information:
+# This is /run/systemd/resolve/stub-resolv.conf managed by man:systemd-resolved(8).
+# Do not edit.
+#
+# This file might be symlinked as /etc/resolv.conf. If you're looking at
+# /etc/resolv.conf and seeing this text, you have followed the symlink.
+#
+# This is a dynamic resolv.conf file for connecting local clients to the
+# internal DNS stub resolver of systemd-resolved. This file lists all
+# configured search domains.
+#
+# Run "resolvectl status" to see details about the uplink DNS servers
+# currently in use.
+#
+# Third party programs should typically not access this file directly, but only
+# through the symlink at /etc/resolv.conf. To manage man:resolv.conf(5) in a
+# different way, replace this symlink by a static file or a different symlink.
+#
+# See man:systemd-resolved.service(8) for details about the supported modes of
+# operation for /etc/resolv.conf.
+
+nameserver 127.0.0.53
+options edns0 trust-ad
+search .
+
+Open Network Ports:
+Netid State  Recv-Q Send-Q                     Local Address:Port  Peer Address:Port
+udp   UNCONN 0      0                                0.0.0.0:5353       0.0.0.0:*   
+udp   UNCONN 0      0                              10.0.2.15:3702       0.0.0.0:*   
+udp   UNCONN 0      0                        239.255.255.250:3702       0.0.0.0:*   
+udp   UNCONN 0      0                                0.0.0.0:36563      0.0.0.0:*   
+udp   UNCONN 0      0                             127.0.0.54:53         0.0.0.0:*   
+udp   UNCONN 0      0                          127.0.0.53%lo:53         0.0.0.0:*   
+udp   UNCONN 0      0                              127.0.0.1:323        0.0.0.0:*   
+udp   UNCONN 0      0                                   [::]:5353          [::]:*   
+udp   UNCONN 0      0      [fe80::a00:27ff:fe0a:d1c4]%enp0s3:3702          [::]:*   
+udp   UNCONN 0      0                       [ff02::c]%enp0s3:3702          [::]:*   
+udp   UNCONN 0      0                                      *:53141            *:*   
+udp   UNCONN 0      0                                  [::1]:323           [::]:*   
+tcp   LISTEN 0      4096                       127.0.0.53%lo:53         0.0.0.0:*   
+tcp   LISTEN 0      4096                          127.0.0.54:53         0.0.0.0:*   
+tcp   LISTEN 0      4096                           127.0.0.1:631        0.0.0.0:*   
+tcp   LISTEN 0      4096                               [::1]:631           [::]:*   
+
+Routing Table:
+default via 10.0.2.2 dev enp0s3 proto dhcp src 10.0.2.15 metric 100 
+10.0.2.0/24 dev enp0s3 proto kernel scope link src 10.0.2.15 metric 100 
